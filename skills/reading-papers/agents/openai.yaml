@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reading Papers"
+  short_description: "Prepare research readings and episode publications"
+  default_prompt: "Use $reading-papers to prepare an episode for Reading Papers from the selected article and available discussion."
