@@ -31,8 +31,9 @@ discussions. The PDF and its editable sources are preserved with the episode.
 The Master conversation coordinates the selection of papers, the organization
 of the collection, and its editorial principles. Individual episode
 conversations develop the scientific discussion and accompanying materials.
-The [editorial procedure](skills/reading-papers/SKILL.md) records this workflow
-for continuity across episodes.
+The [editorial procedure](directives/skills/reading-papers/SKILL.md) records this workflow
+for continuity across episodes. The [reusable episode prompt](directives/episode_prompt.md)
+provides a common starting point for each episode conversation.
 
 ## Episodes
 

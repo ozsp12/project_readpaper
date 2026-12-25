@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reading Papers"
+  short_description: "Research readings, SEO metadata, and thumbnails"
+  default_prompt: "Use $reading-papers to develop an episode from its paper, discussion, and transcript, including SEO metadata, thumbnails, and academic commentary."

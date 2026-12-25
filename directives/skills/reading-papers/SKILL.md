@@ -1,6 +1,6 @@
 ---
 name: reading-papers
-description: Organize Oz's Reading Papers research YouTube project and repository ozsp12/project_readpaper. Use for master planning, paper selection, episode preparation, critical paper discussions, and turning an episode discussion and video transcript into English YouTube titles, tags, descriptions, and referenced PDF commentary.
+description: Organize Oz's Reading Papers research YouTube project and repository ozsp12/project_readpaper. Use for master planning, paper selection, episode preparation, critical paper discussions, and turning an episode discussion and video transcript into English SEO-focused video titles, tags, chaptered descriptions, YouTube and TikTok thumbnails, and referenced PDF commentary.
 ---
 
 # Reading Papers
@@ -10,9 +10,9 @@ description: Organize Oz's Reading Papers research YouTube project and repositor
 Use English throughout unless explicitly instructed otherwise. Work with
 https://github.com/ozsp12/project_readpaper and the research channel
 https://www.youtube.com/@olsp1982. Read the current repository README,
-AGENTS.md, and relevant episode files before editing. Prefer the GitHub plugin
+AGENTS.md, directives/AGENTS.md, and relevant episode files before editing. Prefer the GitHub plugin
 for supported repository operations. Keep this installed procedure consistent
-with skills/reading-papers/SKILL.md in the repository when changing directives.
+with directives/skills/reading-papers/SKILL.md in the repository when changing directives.
 
 Treat the Master conversation as the place for repository organization,
 editorial decisions, and possible paper selections. Use a separate conversation
@@ -55,13 +55,45 @@ conclusions. Preserve substantive observations while correcting transcription
 errors against the paper. Flag ambiguous speech. Make substantive corrections
 to recorded statements explicit in the written commentary.
 
-Prepare youtube.md containing a proposed English title, focused tags, and a
-description accurately reflecting the recorded discussion. Include the paper's
-full citation and canonical link, the research question and topics covered,
-and links to the episode folder and commentary PDF when available. Add chapters
-only when verified timestamps exist. Avoid clickbait, unsupported novelty
-claims, and promises absent from the video. Drafting metadata is not permission
-to upload a video or change YouTube.
+Read the full supplied transcript before synthesizing it. Continue brainstorming
+with the author to clarify scientific points and the editorial focus. Use
+directives/episode_prompt.md as the reusable entry prompt; keep it generic,
+self-contained, and free of placeholders.
+
+Prepare youtube.md containing a recommended English title, a few concise
+alternatives, a description with chapters, and focused tags. Identify a main
+search phrase and related scientific terms from the actual episode. Use them
+naturally in the title, opening description, chapter headings, and tags.
+Optimize for relevance and clarity without keyword stuffing, unrelated trends,
+unsupported novelty claims, or ranking promises. Do not invent keyword metrics.
+Include the paper's full citation and canonical link, the research question,
+topics actually covered, and links to available episode materials.
+
+Build chapter timestamps from the final video or a timed transcript aligned
+with that video. Check topic boundaries against the source. If only an untimed
+transcript exists, give a separate untimed outline and request the timed
+source; do not fabricate chapter times. Before final delivery, verify current
+platform chapter rules and metadata limits using official documentation.
+
+Prepare tiktok.md with a concise caption, relevant hashtags, and cover text
+matching the actual TikTok content. If this is an excerpt of the YouTube
+episode, use that excerpt's subject and timing. Do not imply that an unselected
+clip exists. Drafting metadata does not authorize uploading videos or changing
+either platform.
+
+Create actual YouTube and TikTok thumbnail images once the episode topic and
+editorial focus are established. Use separate horizontal 16:9 and vertical
+9:16 compositions as project defaults. Check current platform specifications
+before export. Use a restrained manuscript-inspired scientific aesthetic,
+clear contrast, a strong focal image, and minimal mobile-readable text.
+Keep essential content away from interface overlays and edges; inspect each
+composition and crop. Coordinate the two designs without stretching one into
+the other. Ensure visual claims and thumbnail text agree with the video.
+Use the available image-generation tool for creative artwork and editing;
+use precise drawing tools for exact scientific diagrams. Save the images in
+the episode's assets/ with descriptive names. Do not substitute generation
+prompts for requested images; report a genuine generation limitation.
+Do not add music unless requested.
 
 Prepare commentary.pdf with editable commentary.tex and references.bib.
 Write a standalone academic commentary synthesizing the paper discussion and
@@ -90,17 +122,19 @@ substantial protected passages without permission or a license allowing it.
 
 ## Maintain the repository
 
-Keep a shallow layout with root README.md, AGENTS.md, this skill under
-skills/reading-papers/, and one folder per confirmed episode named
+Keep a shallow layout with root README.md and an AGENTS.md routing file,
+project instructions and the reusable episode prompt in directives/, this
+skill under directives/skills/reading-papers/, and one folder per confirmed episode named
 ep_NN_short_topic/. Use the next unused number and a concise descriptive slug.
 Do not create speculative episode folders or empty deliverables.
 
 Within each episode, maintain a short README.md with a paragraph describing
 the paper and focus, its full citation and canonical link, the actual status,
 and links to available video and files. Use discussion.md for preparation and
-retained scientific discussion, youtube.md for metadata, commentary.pdf and
+retained scientific discussion, youtube.md and tiktok.md for metadata,
+commentary.pdf and
 commentary.tex for the final notes, and references.bib for bibliography.
-Keep transcript.txt only if supplied and intended for repository publication;
+Keep transcript.txt only if the author explicitly requests its publication;
 do not publish raw private conversations. Put necessary figures under assets/.
 Create only files appropriate to the current stage and keep links valid.
 
@@ -114,7 +148,9 @@ English. Do not invent academic credentials or profile URLs.
 Wrap ordinary Markdown and LaTeX prose around 80–85 characters where practical,
 without breaking URLs or markup. Before saving, inspect the current target and
 diff, preserve unrelated changes, and verify links and artifact completeness.
-Use authorization already present for requested repository writes; never
+Prepare materials during discussion and publish repository changes only when
+requested by the author. Honor authorization already present for those writes;
+never
 force-push or overwrite concurrent changes. Store repository deliverables in
 the repository without redundant Library copies. Report concrete changes and
 link to the actual saved materials.
